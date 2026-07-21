@@ -1,6 +1,6 @@
 # PCN Command-Space Counterfactuals
 
-Pareto-Conditioned Networks (PCN) with command-space counterfactual explanations using ZOO and C&W. Given a fixed state and a requested foil action, CF-ZOO searches for a nearby command that changes the policy decision while minimizing scaled command distance.
+Pareto-Conditioned Networks (PCN) with command-space counterfactual explanations using ZOO and C&W. Given a fixed state and a requested foil action, CF-ZOO searches for a nearby command that changes the policy decision while minimizing scaled command distance. This work is based on the paper "Command Space Counterfactual Explanations for Pareto Conditioned Reinforcement Learning".
 
 <p align="center">
   <img src="readme_gifs/cfzoo_algorithm.gif" alt="Animated CF-ZOO command-space counterfactual search" width="100%">
@@ -8,7 +8,7 @@ Pareto-Conditioned Networks (PCN) with command-space counterfactual explanations
 
 ## Deep Sea Treasure realization
 
-This replay uses the actual Deep Sea Treasure environment art and saved evaluation case 258. From the same state, the original command moves down to treasure 8 in 8 moves; the nearby CF-ZOO command changes the decision to right and realizes treasure 16 in 9 moves.
+This replay uses the actual Deep Sea Treasure environment. From the same state, the original command moves down to treasure 8 in 8 moves; the nearby CF-ZOO command changes the decision to right and realizes treasure 16 in 9 moves.
 
 <p align="center">
   <img src="readme_gifs/dst_counterfactual_realization.gif" alt="Deep Sea Treasure counterfactual realized in the actual environment" width="100%">
