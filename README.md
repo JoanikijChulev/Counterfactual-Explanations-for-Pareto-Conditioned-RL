@@ -8,7 +8,7 @@ Pareto-Conditioned Networks (PCN) with command-space counterfactual explanations
 
 ## Deep Sea Treasure realization
 
-This replay uses the actual Deep Sea Treasure environment. From the same state, the original command moves down to treasure 8 in 8 moves; the nearby CF-ZOO command changes the decision to right and realizes treasure 16 in 9 moves.
+This replay uses the Deep Sea Treasure environment. From the same state, the original command moves down to treasure 8 in 8 moves; the nearby CF-ZOO command changes the decision to right and realizes treasure 16 in 9 moves.
 
 <p align="center">
   <img src="readme_gifs/dst_counterfactual_realization.gif" alt="Deep Sea Treasure counterfactual realized in the actual environment" width="100%">
